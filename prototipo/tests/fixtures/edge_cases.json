@@ -1,0 +1,24 @@
+{
+  "tables": {
+    "DimSucursal": [
+      {"SucursalID": 1, "Sucursal": "O'Brien"},
+      {"SucursalID": 2, "Sucursal": "Negative margin"},
+      {"SucursalID": 3, "Sucursal": "No sales"},
+      {"SucursalID": 4, "Sucursal": "Zero revenue"}
+    ],
+    "DimProducto": [{"ProductoID": 1, "Categoria": "Synthetic", "Producto": "Fixture SKU", "PrecioListaCLP": 100, "CostoUnitarioBaseCLP": 50, "StockMinimo": 0}],
+    "DimCanal": [{"CanalID": 1, "Canal": "Fixture channel"}],
+    "DimFecha": [{"Fecha": "2026-01-01", "Ano": 2026, "Mes": 1, "MesNombre": "Jan", "Trimestre": 1, "DiaSemana": 4}],
+    "FactVenta": [
+      {"VentaLineaID": 1, "Fecha": "2026-01-01", "SucursalID": 1, "ProductoID": 1, "CanalID": 1, "Cantidad": 1, "PrecioUnitarioCLP": 1000, "CostoUnitarioCLP": 500, "DescuentoCLP": 1000, "VentaNetaCLP": 0, "CostoTotalCLP": 500},
+      {"VentaLineaID": 2, "Fecha": "2026-01-01", "SucursalID": 1, "ProductoID": 1, "CanalID": 1, "Cantidad": 2, "PrecioUnitarioCLP": 101, "CostoUnitarioCLP": 40, "DescuentoCLP": 3, "VentaNetaCLP": 199, "CostoTotalCLP": 80},
+      {"VentaLineaID": 3, "Fecha": "2026-01-01", "SucursalID": 2, "ProductoID": 1, "CanalID": 1, "Cantidad": 1, "PrecioUnitarioCLP": 100, "CostoUnitarioCLP": 120, "DescuentoCLP": 0, "VentaNetaCLP": 100, "CostoTotalCLP": 120},
+      {"VentaLineaID": 4, "Fecha": "2026-01-01", "SucursalID": 4, "ProductoID": 1, "CanalID": 1, "Cantidad": 1, "PrecioUnitarioCLP": 20, "CostoUnitarioCLP": 10, "DescuentoCLP": 20, "VentaNetaCLP": 0, "CostoTotalCLP": 10}
+    ]
+  },
+  "summary": {
+    "branches": [[1, "O'Brien"], [2, "Negative margin"], [3, "No sales"], [4, "Zero revenue"]],
+    "sales": [[1, 1, "Synthetic", 1, 199, 580, 3, 1003, 2], [1, 2, "Synthetic", 1, 100, 120, 1, 0, 1], [1, 4, "Synthetic", 1, 0, 10, 1, 20, 1]],
+    "totals": {"ventas": 299, "costos": 710, "unidades": 5, "descuentos": 1023, "lineas": 4}
+  }
+}

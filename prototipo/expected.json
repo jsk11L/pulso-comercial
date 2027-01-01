@@ -1,0 +1,75 @@
+{
+  "input_sha256": "6334117c2dc29d36e4c9282c118b80888a30ce8c968f3e3ba2b5d9adab42b232",
+  "totals": {
+    "net_sales_clp": 1023934028,
+    "cost_clp": 685074044,
+    "units": 27815,
+    "discounts_clp": 38508334,
+    "line_count": 20675,
+    "gross_sales_clp": 1062442362,
+    "gross_margin_clp": 338859984,
+    "margin_pct": "33.093927"
+  },
+  "branches": [
+    {
+      "branch_id": 1,
+      "branch": "Valparaíso",
+      "net_sales_clp": 280885893,
+      "cost_clp": 188045826,
+      "units": 7630,
+      "discounts_clp": 10283911,
+      "line_count": 5740,
+      "gross_sales_clp": 291169804,
+      "gross_margin_clp": 92840067,
+      "margin_pct": "33.052592",
+      "net_sales_clp_difference": 0,
+      "cost_clp_difference": 0,
+      "gross_margin_clp_difference": 0
+    },
+    {
+      "branch_id": 2,
+      "branch": "Viña del Mar",
+      "net_sales_clp": 344607428,
+      "cost_clp": 230901029,
+      "units": 9374,
+      "discounts_clp": 13337685,
+      "line_count": 6865,
+      "gross_sales_clp": 357945113,
+      "gross_margin_clp": 113706399,
+      "margin_pct": "32.995922",
+      "net_sales_clp_difference": 0,
+      "cost_clp_difference": 0,
+      "gross_margin_clp_difference": 0
+    },
+    {
+      "branch_id": 3,
+      "branch": "Quilpué",
+      "net_sales_clp": 218859828,
+      "cost_clp": 146203821,
+      "units": 5909,
+      "discounts_clp": 8161867,
+      "line_count": 4408,
+      "gross_sales_clp": 227021695,
+      "gross_margin_clp": 72656007,
+      "margin_pct": "33.197507",
+      "net_sales_clp_difference": 0,
+      "cost_clp_difference": 0,
+      "gross_margin_clp_difference": 0
+    },
+    {
+      "branch_id": 4,
+      "branch": "Villa Alemana",
+      "net_sales_clp": 179580879,
+      "cost_clp": 119923368,
+      "units": 4902,
+      "discounts_clp": 6724871,
+      "line_count": 3662,
+      "gross_sales_clp": 186305750,
+      "gross_margin_clp": 59657511,
+      "margin_pct": "33.220414",
+      "net_sales_clp_difference": 0,
+      "cost_clp_difference": 0,
+      "gross_margin_clp_difference": 0
+    }
+  ]
+}

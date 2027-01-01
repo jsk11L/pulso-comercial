@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Pulso Comercial | Ventas y rentabilidad</title>
+  <style>/*__CSS__*/</style>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<aside class="sidebar">
+  <a class="brand" href="#main"><svg width="29" height="29" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 18h6l4-11 7 20 4-13h7" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg><span>Pulso<br><strong>Comercial</strong></span></a>
+  <p class="workspace">Retail ficticio <span>2026</span></p>
+  <nav aria-label="Secciones de la demo">
+    <a class="active" href="#main">Visión comercial</a>
+    <a href="#branch-panel">Sucursales</a>
+    <a href="#evidence">Datos y alcance</a>
+  </nav>
+  <div class="roadmap"><strong>Ruta confirmada</strong><ol><li><b>Retail</b><span>En esta demo</span></li><li>B2B<span>Segunda etapa</span></li><li>Suscripciones<span>Etapa posterior</span></li></ol></div>
+  <p class="side-note">Portafolio de Javier<br>Exploración local con datos sintéticos.</p>
+</aside>
+<main id="main">
+  <header class="page-head"><div><p class="breadcrumb">Pulso Comercial / Visión comercial</p><h1>Ventas y rentabilidad</h1><p>Del resultado general al detalle de cada sucursal.</p></div><a class="outline-button" href="#evidence">Ver controles</a></header>
+  <div class="notice"><span class="notice-dot" aria-hidden="true"></span><p><strong>Caso ficticio.</strong> Cifras sintéticas de 2026. Esta demo no es un PBIX ni representa resultados de un cliente.</p></div>
+  <form id="filters" class="filters" aria-label="Filtros del informe">
+    <label>Desde<select id="start" name="start"></select></label>
+    <label>Hasta<select id="end" name="end"></select></label>
+    <label>Sucursal<select id="branch" name="branch"></select></label>
+    <label>Categoría<select id="category" name="category"></select></label>
+    <label>Canal<select id="channel" name="channel"></select></label>
+    <button id="reset" type="button">Restablecer</button>
+  </form>
+  <p id="filter-status" class="filter-status" role="status" aria-live="polite"></p>
+  <section class="metrics" aria-label="Indicadores del periodo">
+    <article class="metric primary"><h2>Ventas netas</h2><p id="sales" class="metric-number">—</p><p id="sales-exact" class="metric-note"></p><span>Después de descuentos</span></article>
+    <article class="metric"><h2>Margen bruto</h2><p id="margin" class="metric-number">—</p><p id="margin-exact" class="metric-note"></p><span>Venta neta menos costo</span></article>
+    <article class="metric"><h2>Margen sobre ventas</h2><p id="rate" class="metric-number">—</p><p class="metric-note">Razón de los totales</p><span>No es utilidad neta</span></article>
+    <article class="metric"><h2>Unidades</h2><p id="units" class="metric-number">—</p><p id="lines" class="metric-note"></p><span>Líneas, no tickets</span></article>
+  </section>
+  <div class="chart-grid">
+    <section class="panel trend-panel" aria-labelledby="trend-heading"><div class="panel-head"><div><h2 id="trend-heading">Cómo evoluciona la venta</h2><p id="period"></p></div><div class="legend"><span><i class="net-key"></i>Venta neta</span><span><i class="cost-key"></i>Costo</span></div></div><div id="trend"></div><details><summary>Ver cifras mensuales</summary><div class="table-scroll"><table><caption>Venta neta, costo y margen por mes, en CLP</caption><thead><tr><th scope="col">Mes</th><th scope="col">Venta neta</th><th scope="col">Costo</th><th scope="col">Margen</th></tr></thead><tbody id="monthly-table"></tbody></table></div></details></section>
+    <section class="panel" aria-labelledby="category-heading"><div class="panel-head"><div><h2 id="category-heading">Qué categorías aportan</h2><p>Participación en la venta seleccionada</p></div></div><div id="categories"></div></section>
+  </div>
+  <section class="panel branch-panel" id="branch-panel" aria-labelledby="branch-heading"><div class="panel-head"><div><h2 id="branch-heading">El resultado por sucursal</h2><p>Selecciona una sucursal para explorar su detalle.</p></div><span class="unit-label">Importes en CLP</span></div><div class="table-scroll"><table><caption class="sr-only">Resultados de las sucursales con los filtros activos</caption><thead><tr><th scope="col">Sucursal</th><th scope="col">Venta neta</th><th scope="col">Aporte a ventas</th><th scope="col">Margen bruto</th><th scope="col">Margen %</th><th scope="col">Unidades</th></tr></thead><tbody id="branch-table"></tbody></table></div><p id="insight" class="insight"></p></section>
+  <section class="evidence" id="evidence" aria-labelledby="evidence-heading"><div><h2 id="evidence-heading">Cifras que se pueden comprobar</h2><p><strong>0 CLP de diferencia</strong> en ventas, costo y margen de cada sucursal al conciliar la entrada completa.</p><p id="quality-note"></p></div><details><summary>Origen, decisiones y límites</summary><p>Retail es el enfoque inicial confirmado. B2B va después; suscripciones, en una etapa posterior. Las decisiones originales se conservan.</p><p>El margen excluye gastos operativos e impuestos simulados. Inventario y metas requieren validaciones propias. OTIF necesita pedidos y entregas; flujo de caja queda para una fase futura.</p><p>Los controles corresponden a la entrada completa, no a una auditoría independiente. El resumen y los CSV tienen el mismo origen sintético.</p><p class="source-hash">SHA-256 de la entrada: <code id="source-hash"></code></p></details></section>
+  <footer>Pulso Comercial · Demo retail local · Sin datos de personas ni empresas reales</footer>
+</main>
+<script id="dataset" type="application/json">__DATA__</script>
+<script>/*__MODEL__*/</script>
+<script>/*__APP__*/</script>
+</body>
+</html>

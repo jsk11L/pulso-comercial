@@ -1,0 +1,14 @@
+// Create each definition as an individual measure on fact_sale_line.
+// Gross Margin % is a fraction; format it as 0.000000% in Power BI.
+Net Sales CLP = COALESCE(SUM(fact_sale_line[net_sales_clp]), 0)
+Cost CLP = COALESCE(SUM(fact_sale_line[cost_clp]), 0)
+Gross Margin CLP = [Net Sales CLP] - [Cost CLP]
+Gross Margin % = DIVIDE([Gross Margin CLP], [Net Sales CLP])
+Gross Sales CLP = COALESCE(SUMX(fact_sale_line, fact_sale_line[quantity] * fact_sale_line[unit_price_clp]), 0)
+Discounts CLP = COALESCE(SUM(fact_sale_line[discount_clp]), 0)
+Units = COALESCE(SUM(fact_sale_line[quantity]), 0)
+Sale Lines = COALESCE(COUNTROWS(fact_sale_line), 0)
+Net Sales Formula CLP = [Gross Sales CLP] - [Discounts CLP]
+Net Sales Difference CLP = [Net Sales CLP] - [Net Sales Formula CLP]
+Cost Formula CLP = COALESCE(SUMX(fact_sale_line, fact_sale_line[quantity] * fact_sale_line[unit_cost_clp]), 0)
+Cost Difference CLP = [Cost CLP] - [Cost Formula CLP]
